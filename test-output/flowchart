@@ -1,0 +1,12 @@
+// Flowchart
+digraph {
+	fontsize=20 label=Flowchart labelloc=t
+	node [fillcolor=lightblue shape=box style="rounded,filled"]
+	Data_Collection [label="Data Collection"]
+	Analysis [label=Analysis]
+	Data_Collection -> Analysis
+	Validation [label=Validation]
+	Analysis -> Validation
+	Report [label=Report]
+	Validation -> Report
+}

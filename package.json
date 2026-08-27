@@ -1,0 +1,21 @@
+{
+  "name": "tawaz-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for creating and processing Microsoft Office files (DOCX, PPTX, XLSX)",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["mcp", "office", "docx", "pptx", "xlsx", "microsoft", "tawaz"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "docx": "^9.3.0",
+    "exceljs": "^4.4.0",
+    "pptxgenjs": "^3.12.0",
+    "zod": "^3.25.1"
+  }
+}
