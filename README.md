@@ -1,39 +1,54 @@
-# Tawaz MCP - DocuStudio Edition
+<div align="center">
 
-Advanced Research & Documentation Engine built on MCP (Model Context Protocol).
+# ⚡ Tawaz MCP
 
-## Features
+### *The Ultimate Research & Documentation Engine*
 
-### Document Creation & Editing
-- **create_docx** / **edit_docx** - Word documents with headings, paragraphs, bullets, tables
-- **create_pptx** / **edit_pptx** - PowerPoint presentations with slides
-- **create_xlsx** / **edit_xlsx** - Excel spreadsheets with multiple sheets
+**Transform how you create documents, diagrams, charts, and citations — all from one MCP server.**
 
-### Visual Intelligence & Diagramming
-- **create_diagram** - Generate flowcharts, org charts, mind maps using Graphviz
-  - Types: `flowchart`, `orgchart`, `mindmap`, `mermaid`
-  - Auto-generates high-res PNG images
+[![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-blue?style=for-the-badge&logo=metallicsearch)](https://modelcontextprotocol.io)
+[![Node.js](https://img.shields.io/badge/Node.js-18+-green?style=for-the-badge&logo=node.js)](https://nodejs.org)
+[![Python](https://img.shields.io/badge/Python-3.x-yellow?style=for-the-badge&logo=python)](https://python.org)
+[![License](https://img.shields.io/badge/License-ISC-purple?style=for-the-badge)](LICENSE)
 
-### Data Visualization
-- **create_chart** - Generate charts from data using Matplotlib
-  - Types: `bar`, `line`, `scatter`, `pie`, `heatmap`, `grouped_bar`
-  - Embeds as static images in documents
+---
 
-### Citation & Reference Management
-- **parse_references** - Parse BibTeX, RIS, or JSON citation files
-- **generate_bibliography** - Generate formatted reference lists (APA, MLA, Chicago, IEEE)
-- **format_citation** - Format individual citations
+**Tawaz MCP** is not just another document generator. It's a full-featured research workflow engine that turns your AI assistant into a documentation powerhouse.
 
-### Project Management
-- **create_project_structure** - Create research project folder structure
-- **search_in_folder** - Global search across documents
-- **get_file_info** - Get file metadata
+Create Word docs. Build PowerPoint decks. Generate Excel sheets. Draw flowcharts. Render charts. Manage citations. All with a single tool call.
 
-## Installation
+</div>
+
+---
+
+## 🔥 Why Tawaz MCP?
+
+| Feature | Description |
+|:--------|:------------|
+| **DOCX** | Create & edit Word documents with headings, tables, bullets |
+| **PPTX** | Build PowerPoint presentations with styled slides |
+| **XLSX** | Generate Excel spreadsheets with multiple sheets |
+| **Diagrams** | Flowcharts, org charts, mind maps via Graphviz |
+| **Charts** | Bar, line, scatter, pie, heatmap via Matplotlib |
+| **Citations** | Parse BibTeX/RIS, generate APA/MLA/IEEE bibliographies |
+| **Search** | Global search across all documents in a project |
+| **Structure** | Auto-create research project folder layouts |
+
+---
+
+## ⚙️ Installation
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) 18+
+- [Python](https://python.org/) 3.x
+- [Graphviz](https://graphviz.org/download/) (for diagrams) — add to PATH
+
+### Setup
 
 ```bash
-# Clone the repository
-git clone https://github.com/YOUR_USERNAME/tawaz-mcp.git
+# Clone the repo
+git clone https://github.com/Rockstar-1281/tawaz-mcp.git
 cd tawaz-mcp
 
 # Install Node.js dependencies
@@ -43,11 +58,11 @@ npm install
 py -m pip install graphviz matplotlib bibtexparser pillow
 ```
 
-**Note:** Python 3.x must be installed and available via `py` command.
+---
 
-## Usage with OpenCode
+## 🔌 Connect to OpenCode
 
-Add this to your OpenCode MCP configuration (`~/.config/opencode/opencode.json`):
+Add this to your OpenCode config (`~/.config/opencode/opencode.json`):
 
 ```json
 {
@@ -60,7 +75,49 @@ Add this to your OpenCode MCP configuration (`~/.config/opencode/opencode.json`)
 }
 ```
 
-## Tool Examples
+Restart OpenCode. Done.
+
+---
+
+## 🧰 Available Tools
+
+### 📄 Document Tools
+
+| Tool | What it does |
+|:-----|:-------------|
+| `create_docx` | Create Word docs with headings, tables, bullets |
+| `edit_docx` | Append, prepend, or replace content in existing DOCX |
+| `create_pptx` | Build PowerPoint presentations |
+| `edit_pptx` | Add new slides to existing PPTX |
+| `create_xlsx` | Generate Excel spreadsheets |
+| `edit_xlsx` | Add rows, update cells, manage sheets |
+
+### 🎨 Visual Intelligence
+
+| Tool | What it does |
+|:-----|:-------------|
+| `create_diagram` | Generate flowcharts, org charts, mind maps (Graphviz) |
+| `create_chart` | Create bar, line, scatter, pie, heatmap charts (Matplotlib) |
+
+### 📚 Citation Management
+
+| Tool | What it does |
+|:-----|:-------------|
+| `parse_references` | Parse BibTeX, RIS, or JSON citation files |
+| `generate_bibliography` | Generate APA, MLA, Chicago, IEEE bibliographies |
+| `format_citation` | Format individual in-text citations |
+
+### 🛠️ Project Utilities
+
+| Tool | What it does |
+|:-----|:-------------|
+| `create_project_structure` | Scaffold a research project folder |
+| `search_in_folder` | Search across all docs in a folder |
+| `get_file_info` | Get file metadata |
+
+---
+
+## 💡 Examples
 
 ### Create a Flowchart
 
@@ -73,7 +130,7 @@ create_diagram({
 });
 ```
 
-### Create a Chart
+### Generate a Chart
 
 ```javascript
 create_chart({
@@ -85,7 +142,7 @@ create_chart({
 });
 ```
 
-### Parse Citations (BibTeX)
+### Parse BibTeX References
 
 ```javascript
 parse_references({
@@ -94,19 +151,27 @@ parse_references({
 });
 ```
 
-### Generate Bibliography
+### Generate APA Bibliography
 
 ```javascript
 generate_bibliography({
   references: JSON.stringify([
-    { key: "smith2023", type: "article", fields: { author: "Smith", title: "AI Research", year: "2023", journal: "Nature" } },
-    { key: "jones2022", type: "article", fields: { author: "Jones", title: "ML Applications", year: "2022", journal: "Science" } }
+    {
+      key: "smith2023",
+      type: "article",
+      fields: {
+        author: "Smith, John",
+        title: "AI Research",
+        year: "2023",
+        journal: "Nature"
+      }
+    }
   ]),
   style: "apa"
 });
 ```
 
-### Create Research Project Structure
+### Create a Research Project
 
 ```javascript
 create_project_structure({
@@ -115,7 +180,7 @@ create_project_structure({
 });
 ```
 
-This creates:
+Creates:
 ```
 my-research/
 ├── assets/
@@ -127,7 +192,7 @@ my-research/
 └── exports/
 ```
 
-### Create DOCX with Embedded Content
+### Build a DOCX Report
 
 ```javascript
 create_docx({
@@ -150,34 +215,53 @@ create_docx({
 });
 ```
 
-## Supported Formats
+---
+
+## 📊 Supported Formats
 
 | Format | Create | Edit |
-|--------|--------|------|
-| DOCX   | ✓      | ✓    |
-| PPTX   | ✓      | ✓    |
-| XLSX   | ✓      | ✓    |
+|:-------|:------:|:----:|
+| DOCX   | ✅     | ✅   |
+| PPTX   | ✅     | ✅   |
+| XLSX   | ✅     | ✅   |
 
-## Visual Intelligence
+---
 
-| Type | Tool | Library |
-|------|------|---------|
-| Flowchart | create_diagram | Graphviz |
-| Org Chart | create_diagram | Graphviz |
-| Mind Map | create_diagram | Graphviz |
-| Bar Chart | create_chart | Matplotlib |
-| Line Chart | create_chart | Matplotlib |
-| Scatter Plot | create_chart | Matplotlib |
-| Pie Chart | create_chart | Matplotlib |
-| Heatmap | create_chart | Matplotlib |
+## 🎯 Visual Intelligence
 
-## Citation Styles
+| Diagram Type | Chart Type | Citation Style |
+|:-------------|:-----------|:---------------|
+| Flowchart    | Bar        | APA            |
+| Org Chart    | Line       | MLA            |
+| Mind Map     | Scatter    | Chicago        |
+| Mermaid      | Pie        | IEEE           |
+|              | Heatmap    |                |
+|              | Grouped    |                |
 
-- APA (American Psychological Association)
-- MLA (Modern Language Association)
-- Chicago
-- IEEE
+---
 
-## License
+## 🤝 Contributing
 
-ISC
+Contributions welcome! Fork the repo, create a feature branch, and submit a PR.
+
+```bash
+git checkout -b feature/amazing-feature
+git commit -m "Add amazing feature"
+git push origin feature/amazing-feature
+```
+
+---
+
+## 📄 License
+
+ISC License — see [LICENSE](LICENSE) for details.
+
+---
+
+<div align="center">
+
+**Built with ❤️ by [Rockstar-1281](https://github.com/Rockstar-1281)**
+
+*Star ⭐ the repo if you find it useful!*
+
+</div>
