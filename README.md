@@ -60,9 +60,22 @@ py -m pip install graphviz matplotlib bibtexparser pillow
 
 ---
 
-## 🔌 Connect to OpenCode
+## 🔌 Works Everywhere
 
-Add this to your OpenCode config (`~/.config/opencode/opencode.json`):
+Tawaz MCP uses the **Model Context Protocol (MCP)** — an open standard supported by all major AI coding tools. Works with:
+
+| Client | Config Location |
+|:-------|:----------------|
+| **OpenCode** | `~/.config/opencode/opencode.json` |
+| **Claude Code** | `~/.claude/settings.json` or project `.mcp.json` |
+| **Codex CLI** | `~/.codex/config.toml` |
+| **Cursor** | `~/.cursor/mcp.json` |
+| **Windsurf** | `~/.windsurf/mcp.json` |
+| **Zed** | `~/.zed/settings.json` |
+| **Cline** | `~/.cline/mcp.json` |
+| **Custom Apps** | Any MCP client — just point to the server |
+
+### OpenCode
 
 ```json
 {
@@ -75,7 +88,41 @@ Add this to your OpenCode config (`~/.config/opencode/opencode.json`):
 }
 ```
 
-Restart OpenCode. Done.
+### Claude Code
+
+```json
+{
+  "mcpServers": {
+    "tawaz": {
+      "command": "node",
+      "args": ["C:\\path\\to\\tawaz-mcp\\index.js"]
+    }
+  }
+}
+```
+
+### Codex CLI
+
+```toml
+[mcp_servers.tawaz]
+command = "node"
+args = ["C:\\path\\to\\tawaz-mcp\\index.js"]
+```
+
+### Cursor / Windsurf
+
+```json
+{
+  "mcpServers": {
+    "tawaz": {
+      "command": "node",
+      "args": ["C:\\path\\to\\tawaz-mcp\\index.js"]
+    }
+  }
+}
+```
+
+> **Note:** Replace `C:\path\to\tawaz-mcp` with the actual path to your cloned repo.
 
 ---
 
