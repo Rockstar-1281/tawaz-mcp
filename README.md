@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ Tawaz MCP
+#  Tawaz DocStudio
 
 ### *The Ultimate Research & Documentation Engine*
 
@@ -21,7 +21,7 @@ Create Word docs. Build PowerPoint decks. Generate Excel sheets. Draw flowcharts
 
 ---
 
-## 🔥 Why Tawaz MCP?
+##  Why Tawaz DocStudio?
 
 | Feature | Description |
 |:--------|:------------|
@@ -36,7 +36,7 @@ Create Word docs. Build PowerPoint decks. Generate Excel sheets. Draw flowcharts
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 ### Prerequisites
 
@@ -60,7 +60,7 @@ py -m pip install graphviz matplotlib bibtexparser pillow
 
 ---
 
-## 🔌 Works Everywhere
+##  Works Everywhere
 
 Tawaz MCP uses the **Model Context Protocol (MCP)** — an open standard supported by all major AI coding tools. Works with:
 
@@ -126,9 +126,9 @@ args = ["C:\\path\\to\\tawaz-mcp\\index.js"]
 
 ---
 
-## 🧰 Available Tools
+##  Available Tools
 
-### 📄 Document Tools
+###  Document Tools
 
 | Tool | What it does |
 |:-----|:-------------|
@@ -139,14 +139,14 @@ args = ["C:\\path\\to\\tawaz-mcp\\index.js"]
 | `create_xlsx` | Generate Excel spreadsheets |
 | `edit_xlsx` | Add rows, update cells, manage sheets |
 
-### 🎨 Visual Intelligence
+###  Visual Intelligence
 
 | Tool | What it does |
 |:-----|:-------------|
 | `create_diagram` | Generate flowcharts, org charts, mind maps (Graphviz) |
 | `create_chart` | Create bar, line, scatter, pie, heatmap charts (Matplotlib) |
 
-### 📚 Citation Management
+###  Citation Management
 
 | Tool | What it does |
 |:-----|:-------------|
@@ -154,7 +154,7 @@ args = ["C:\\path\\to\\tawaz-mcp\\index.js"]
 | `generate_bibliography` | Generate APA, MLA, Chicago, IEEE bibliographies |
 | `format_citation` | Format individual in-text citations |
 
-### 🛠️ Project Utilities
+###  Project Utilities
 
 | Tool | What it does |
 |:-----|:-------------|
@@ -164,7 +164,7 @@ args = ["C:\\path\\to\\tawaz-mcp\\index.js"]
 
 ---
 
-## 💡 Examples
+##  Examples
 
 ### Create a Flowchart
 
@@ -264,7 +264,7 @@ create_docx({
 
 ---
 
-## 📊 Supported Formats
+##  Supported Formats
 
 | Format | Create | Edit |
 |:-------|:------:|:----:|
@@ -274,7 +274,7 @@ create_docx({
 
 ---
 
-## 🎯 Visual Intelligence
+##  Visual Intelligence
 
 | Diagram Type | Chart Type | Citation Style |
 |:-------------|:-----------|:---------------|
@@ -287,7 +287,7 @@ create_docx({
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions welcome! Fork the repo, create a feature branch, and submit a PR.
 
@@ -299,7 +299,7 @@ git push origin feature/amazing-feature
 
 ---
 
-## 📄 License
+##  License
 
 ISC License — see [LICENSE](LICENSE) for details.
 
