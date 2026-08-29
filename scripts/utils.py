@@ -130,7 +130,7 @@ if __name__ == '__main__':
             print(json.dumps({"success": True, "toc": result}))
         
         elif action == 'search':
-            search_term = sys.argv[4] if len(sys.argv) > 4 else ''
+            search_term = sys.argv[3] if len(sys.argv) > 3 else ''
             result = search_in_folder(input_data, search_term)
             print(json.dumps({"success": True, "results": result}))
         
@@ -147,7 +147,7 @@ if __name__ == '__main__':
             print(json.dumps({"success": True, "outline": result}))
         
         elif action == 'create_project':
-            project_name = sys.argv[4] if len(sys.argv) > 4 else 'research_project'
+            project_name = sys.argv[3] if len(sys.argv) > 3 else 'research_project'
             result = create_project_structure(project_name, input_data)
             print(json.dumps({"success": True, "paths": result}))
         
